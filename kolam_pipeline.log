@@ -1,0 +1,47 @@
+2025-09-07 18:32:05,122 - INFO - Preprocessor initialized
+2025-09-07 18:32:05,124 - INFO - Dot detector initialized
+2025-09-07 18:32:05,125 - INFO - Line segmenter initialized
+2025-09-07 18:32:45,737 - INFO - Preprocessor initialized
+2025-09-07 18:32:45,737 - INFO - Dot detector initialized
+2025-09-07 18:32:45,738 - INFO - Line segmenter initialized
+2025-09-07 18:32:45,738 - INFO - Creating synthetic demo Kolam...
+2025-09-07 18:32:45,758 - INFO - Demo Kolam created: demo_kolam.png
+2025-09-07 18:32:45,758 - INFO - Pattern: 1-5-1 rhombic with 13 dots
+2025-09-07 18:32:45,759 - INFO - Starting Kolam Pattern Analysis Pipeline
+2025-09-07 18:32:45,759 - INFO - ==================================================
+2025-09-07 18:32:45,799 - INFO - Detected material type: rice_flour
+2025-09-07 18:32:45,833 - ERROR - Pipeline failed: Preprocessing failed: too many values to unpack (expected 2)
+2025-09-07 18:32:45,834 - INFO - Cleaned up temp file: demo_kolam.png
+2025-09-07 18:39:38,947 - INFO - Preprocessor initialized
+2025-09-07 18:39:38,948 - INFO - Dot detector initialized
+2025-09-07 18:39:38,948 - INFO - Line segmenter initialized
+2025-09-07 18:39:38,948 - INFO - Creating synthetic demo Kolam...
+2025-09-07 18:39:38,955 - INFO - Demo Kolam created: demo_kolam.png
+2025-09-07 18:39:38,955 - INFO - Pattern: 1-5-1 rhombic with 13 dots
+2025-09-07 18:39:38,955 - INFO - Starting Kolam Pattern Analysis Pipeline
+2025-09-07 18:39:38,955 - INFO - ==================================================
+2025-09-07 18:39:38,979 - INFO - Detected material type: rice_flour
+2025-09-07 18:39:39,000 - ERROR - Pipeline failed: Preprocessing failed: too many values to unpack (expected 2)
+2025-09-07 18:39:39,001 - INFO - Cleaned up temp file: demo_kolam.png
+2025-09-08 12:49:55,302 - INFO - Preprocessor initialized
+2025-09-08 12:49:55,307 - INFO - Dot detector initialized
+2025-09-08 12:49:55,307 - INFO - Line segmenter initialized
+2025-09-08 12:49:55,308 - INFO - Creating synthetic demo Kolam...
+2025-09-08 12:49:55,328 - INFO - Demo Kolam created: demo_kolam.png
+2025-09-08 12:49:55,329 - INFO - Pattern: 1-5-1 rhombic with 13 dots
+2025-09-08 12:49:55,330 - INFO - Starting Kolam Pattern Analysis Pipeline
+2025-09-08 12:49:55,331 - INFO - ==================================================
+2025-09-08 12:49:55,372 - INFO - Detected material type: rice_flour
+2025-09-08 12:49:55,422 - ERROR - Pipeline failed: Preprocessing failed: too many values to unpack (expected 2)
+2025-09-08 12:49:55,423 - INFO - Cleaned up temp file: demo_kolam.png
+2025-09-08 13:08:29,545 - INFO - Preprocessor initialized
+2025-09-08 13:08:29,546 - INFO - Dot detector initialized
+2025-09-08 13:08:29,546 - INFO - Line segmenter initialized
+2025-09-08 13:08:29,547 - INFO - Creating synthetic demo Kolam...
+2025-09-08 13:08:29,556 - INFO - Demo Kolam created: demo_kolam.png
+2025-09-08 13:08:29,556 - INFO - Pattern: 1-5-1 rhombic with 13 dots
+2025-09-08 13:08:29,556 - INFO - Starting Kolam Pattern Analysis Pipeline
+2025-09-08 13:08:29,557 - INFO - ==================================================
+2025-09-08 13:08:29,589 - INFO - Detected material type: rice_flour
+2025-09-08 13:08:29,628 - ERROR - Pipeline failed: Preprocessing failed: too many values to unpack (expected 2)
+2025-09-08 13:08:29,629 - INFO - Cleaned up temp file: demo_kolam.png
