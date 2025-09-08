@@ -480,7 +480,7 @@ class KolamLineSegmenter:
             return 0.0
 
         distances = np.sqrt(np.sum(np.diff(curve, axis=0) ** 2, axis=1))
-        return np.sum(distances)
+        return float(np.sum(distances))
 
     def segment_lines(
         self,
@@ -844,6 +844,23 @@ class KolamLineSegmenter:
         # Return distance
         return np.linalg.norm(point - closest_point)
 
+
+    def _convert_for_json(self, obj):
+        """Convert numpy types to JSON-serializable types"""
+        import numpy as np
+        if isinstance(obj, np.integer):
+            return int(obj)
+        elif isinstance(obj, np.floating):
+            return float(obj)
+        elif isinstance(obj, np.ndarray):
+            return obj.tolist()
+        elif isinstance(obj, dict):
+            return {key: self._convert_for_json(value) for key, value in obj.items()}
+        elif isinstance(obj, list):
+            return [self._convert_for_json(item) for item in obj]
+        else:
+            return obj
+
     def export_line_data(self, filename: str, format: str = "json"):
         """
         Export detected line data for use in other modules.
@@ -857,9 +874,9 @@ class KolamLineSegmenter:
         # Prepare export data
         export_data = {
             "curves": [],
-            "connectivity_graph": self.connectivity_graph,
-            "one_stroke_paths": self.extract_one_stroke_paths(self.connectivity_graph),
-            "vectorized_curves": self.vectorize_curves(self.detected_lines),
+            "connectivity_graph": self._convert_for_json(self.connectivity_graph),
+            "one_stroke_paths": self._convert_for_json(self.extract_one_stroke_paths(self.connectivity_graph)),
+            "vectorized_curves": self._convert_for_json(self.vectorize_curves(self.detected_lines)),
         }
 
         # Convert numpy arrays to lists for JSON serialization
